@@ -1,0 +1,23 @@
+cat > .gitignore <<'EOF'
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated files
+outputs/
+logs/
+
+# OS files
+.DS_Store
+EOF
