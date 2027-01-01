@@ -1,23 +1,18 @@
-cat > .gitignore <<'EOF'
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
+# Dataset files
+dataset/images/
+dataset/masks/
+dataset/metadata/ground_truth.json
 
 # Python
 __pycache__/
 *.py[cod]
-venv/
 .venv/
 
-# IDE settings
-.vscode/
-.idea/
+# Secrets
+.env
+.env.*
+!.env.example
 
-# Generated files
+# Generated outputs
 outputs/
 logs/
-
-# OS files
-.DS_Store
-EOF
