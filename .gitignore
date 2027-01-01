@@ -16,3 +16,6 @@ __pycache__/
 # Generated outputs
 outputs/
 logs/
+
+# Complaint evaluation labels - never expose to inference
+dataset/complaints/complaint_evaluation.json
