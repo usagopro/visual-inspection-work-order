@@ -1,4 +1,4 @@
-cat > .gitignore <<'EOF'
+@'
 # Environment variables and secrets
 .env
 .env.*
@@ -7,17 +7,28 @@ cat > .gitignore <<'EOF'
 # Python
 __pycache__/
 *.py[cod]
-venv/
 .venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # IDE settings
 .vscode/
 .idea/
 
+# Dataset and evaluation reports
+dataset/
+reports/
+
 # Generated files
 outputs/
 logs/
+*.log
 
 # OS files
 .DS_Store
-EOF
+Thumbs.db
+desktop.ini
+'@ | Set-Content -Encoding utf8 .gitignore
