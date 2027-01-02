@@ -1,57 +1,121 @@
 
 """
-Generic few-shot examples for industrial visual inspection.
+Few-shot examples for high-sensitivity industrial visual
+quality inspection.
 
-These examples demonstrate inspection reasoning patterns
-that can be applied across different component categories.
+These examples demonstrate how to identify and report
+small physical, geometric, surface and configuration
+deviations without inventing defects.
 """
 
 FEW_SHOT_EXAMPLES = [
 
     {
-        "type": "normal",
+        "type": "normal_component",
         "observation": (
-            "No obvious physical irregularities are visible "
-            "in the inspected region."
+            "The component has a consistent visible shape. "
+            "Its repeated structural features appear uniform, "
+            "and no obvious surface damage or missing parts "
+            "are visible."
         ),
         "assessment": (
-            "No visible abnormality established from the image."
+            "No visible physical or configuration abnormality "
+            "established from the inspected image."
         ),
         "conclusion": (
-            "Report the observed condition without inventing "
-            "a defect. Mention limitations of visual inspection."
+            "Describe the observed condition. Do not invent "
+            "defects merely to produce an abnormality finding. "
+            "Mention relevant limitations of visual inspection."
         )
     },
 
     {
-        "type": "physical_anomaly",
+        "type": "minor_surface_defect",
         "observation": (
-            "A component has visible deformation or damage "
-            "in a specific region."
+            "A small scratch, ink mark or surface imperfection "
+            "is visible on an otherwise intact manufactured "
+            "component."
         ),
         "assessment": (
-            "Potential physical abnormality."
+            "Potential surface-quality abnormality."
         ),
         "conclusion": (
-            "Describe the visible evidence and approximate "
-            "location. Do not infer hidden failures or severity "
-            "without further verification."
+            "Report the imperfection even if it appears minor. "
+            "Describe its location and visible characteristics. "
+            "Do not assume that it affects functionality or "
+            "automatically violates manufacturing specifications."
         )
     },
 
     {
-        "type": "configuration_concern",
+        "type": "geometric_deviation",
         "observation": (
-            "Multiple components share an identical visible "
-            "identification feature or show an unusual arrangement."
+            "A manufactured component has an unexpected "
+            "protrusion, dent, deformation or irregularity "
+            "in one of its geometric features."
+        ),
+        "assessment": (
+            "Potential geometric or physical abnormality."
+        ),
+        "conclusion": (
+            "Identify the affected feature, location and visible "
+            "difference from the surrounding geometry. "
+            "Recommend comparison with an approved reference "
+            "or engineering drawing when necessary."
+        )
+    },
+
+    {
+        "type": "missing_component",
+        "observation": (
+            "An expected component position appears empty, "
+            "with no visible component occupying that position."
+        ),
+        "assessment": (
+            "Potential component-completeness and configuration "
+            "abnormality."
+        ),
+        "conclusion": (
+            "Report the empty position, its location and the "
+            "visible evidence. Explain the possible implications "
+            "cautiously and recommend verification against the "
+            "intended component configuration."
+        )
+    },
+
+    {
+        "type": "configuration_inconsistency",
+        "observation": (
+            "Repeated components display different or repeated "
+            "identification features, colours or arrangements."
         ),
         "assessment": (
             "Potential configuration or identification concern."
         ),
         "conclusion": (
-            "Explain the possible identification or maintenance "
-            "implication. Verify against applicable specifications "
-            "and documentation before declaring non-compliance."
+            "Describe the actual visible arrangement and identify "
+            "the inconsistency. Do not assume the expected "
+            "configuration without a reference specification. "
+            "Recommend verification against manufacturer "
+            "documentation."
+        )
+    },
+
+    {
+        "type": "damaged_functional_geometry",
+        "observation": (
+            "A manufactured component has a visibly damaged "
+            "tip, edge, thread or other feature that appears "
+            "different from its intended regular geometry."
+        ),
+        "assessment": (
+            "Potential geometric and functional-quality "
+            "abnormality."
+        ),
+        "conclusion": (
+            "Describe the affected feature and visible damage. "
+            "Explain possible functional implications without "
+            "claiming that the component has definitively failed."
         )
     },
 
@@ -59,14 +123,15 @@ FEW_SHOT_EXAMPLES = [
         "type": "insufficient_evidence",
         "observation": (
             "The relevant component region is obscured, blurry, "
-            "or insufficiently visible."
+            "poorly illuminated or insufficiently visible."
         ),
         "assessment": (
             "Insufficient visual evidence."
         ),
         "conclusion": (
-            "Do not guess or invent abnormalities. Request a "
-            "clearer image or additional inspection."
+            "Do not guess or invent abnormalities. Describe "
+            "the inspection limitation and request a clearer "
+            "image or additional inspection."
         )
     }
 ]
@@ -74,7 +139,7 @@ FEW_SHOT_EXAMPLES = [
 
 def get_examples() -> list:
     """
-    Return generic few-shot examples applicable across
-    supported industrial component categories.
+    Return generic examples applicable across supported
+    industrial component categories.
     """
     return FEW_SHOT_EXAMPLES
