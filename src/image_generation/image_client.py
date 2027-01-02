@@ -57,7 +57,11 @@ class ImageGenerationClient:
                 timeout=180
             )
 
-            response.raise_for_status()
+            if not response.ok:
+                raise RuntimeError(
+                    f"Cloudflare API error ({response.status_code}): "
+                    f"{response.text}"
+                )
 
             data = response.json()
 

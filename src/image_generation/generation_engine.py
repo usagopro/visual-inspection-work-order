@@ -1,4 +1,4 @@
-
+﻿
 import json
 from pathlib import Path
 from typing import Any
@@ -21,6 +21,7 @@ class ImageGenerationEngine:
         self.client = ImageGenerationClient()
 
     @staticmethod
+    @staticmethod
     def _build_visual_context(
         vision_report: dict[str, Any] | None
     ) -> str:
@@ -28,17 +29,17 @@ class ImageGenerationEngine:
         if not vision_report:
             return "No visual inspection report provided."
 
-        # Vision client returns its analysis under the "analysis" key.
         analysis = vision_report.get("analysis", vision_report)
 
+        # Prioritize actual observations and abnormalities.
         relevant_fields = [
-            "component_description",
-            "physical_observations",
             "physical_abnormalities",
+            "physical_observations",
+            "component_description",
             "configuration_concerns",
-            "image_quality",
             "uncertainty_and_limitations",
-            "recommended_verification"
+            "recommended_verification",
+            "image_quality"
         ]
 
         context_parts = []
@@ -50,16 +51,16 @@ class ImageGenerationEngine:
                 continue
 
             if isinstance(value, (dict, list)):
-                value = json.dumps(value, indent=2)
+                value = json.dumps(value, separators=(",", ":"))
 
             context_parts.append(
                 f"{field.replace('_', ' ').title()}: {value}"
             )
 
-        if not context_parts:
-            return "No relevant visual observations available."
+        context = "\n".join(context_parts)
 
-        return "\n".join(context_parts)
+        # Keep visual context within a controlled budget.
+        return context[:450]
 
     def generate(
         self,
@@ -82,24 +83,31 @@ class ImageGenerationEngine:
 
         visual_context = self._build_visual_context(vision_report)
 
-        additional_context = validated_request.additional_context
-
-        if additional_context:
-            additional_context += "\n\n"
-
-        additional_context += (
-            "VISUAL CONTEXT FROM ORIGINAL INSPECTION:\n"
-            + visual_context
-        )
+        additional_context = validated_request.additional_context[:150]
 
         prompt = GENERATION_PROMPT.format(
-            component_type=validated_request.component_type,
-            issue_description=validated_request.issue_description,
+            component_type=validated_request.component_type[:80],
+            issue_description=validated_request.issue_description[:250],
             illustration_type=validated_request.illustration_type.value,
-            additional_context=additional_context,
-            safety_notes="; ".join(validated_request.safety_notes)
-            or "No additional safety notes provided."
+            additional_context=(
+                additional_context
+                + "\n"
+                + visual_context
+            ),
+            safety_notes="; ".join(
+                validated_request.safety_notes
+            )[:200] or "No additional safety notes."
         )
+
+        # Enforce the Cloudflare FLUX prompt limit.
+        if len(prompt) > 2048:
+            return {
+                "success": False,
+                "error": (
+                    "Generated prompt exceeds the "
+                    "Cloudflare 2048-character limit."
+                )
+            }
 
         result = self.client.generate_image(
             prompt=prompt,
