@@ -1,0 +1,1082 @@
+[
+    {
+        "complaint_id": "complaint_001",
+        "sample_id": "metal_nut_test_normal_058",
+        "equipment_category": "metal_nut",
+        "operator_persona": "quality_inspector",
+        "tone": "formal",
+        "complaint_text": "Something seems a little different, but I cannot identify what it is.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_002",
+        "sample_id": "screw_test_anomaly_111",
+        "equipment_category": "screw",
+        "operator_persona": "shift_supervisor",
+        "tone": "direct",
+        "complaint_text": "This component is submitted for routine quality inspection.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_003",
+        "sample_id": "cable_test_normal_020",
+        "equipment_category": "cable",
+        "operator_persona": "new_operator",
+        "tone": "uncertain",
+        "complaint_text": "This component caught my attention. Please examine it carefully.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_004",
+        "sample_id": "screw_test_normal_098",
+        "equipment_category": "screw",
+        "operator_persona": "busy_operator",
+        "tone": "brief",
+        "complaint_text": "I'm uncertain about the condition of this component. Please check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_005",
+        "sample_id": "metal_nut_test_anomaly_078",
+        "equipment_category": "metal_nut",
+        "operator_persona": "quality_inspector",
+        "tone": "formal",
+        "complaint_text": "This metal nut appears to be fine. Please confirm its condition.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_006",
+        "sample_id": "cable_test_anomaly_039",
+        "equipment_category": "cable",
+        "operator_persona": "production_operator",
+        "tone": "casual",
+        "complaint_text": "I'm not sure whether this is normal. Could you take a look?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_007",
+        "sample_id": "cable_test_anomaly_027",
+        "equipment_category": "cable",
+        "operator_persona": "routine_inspector",
+        "tone": "neutral",
+        "complaint_text": "Please examine the component and document your observations.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_008",
+        "sample_id": "metal_nut_test_anomaly_070",
+        "equipment_category": "metal_nut",
+        "operator_persona": "maintenance_engineer",
+        "tone": "analytical",
+        "complaint_text": "Please perform a visual inspection of this metal nut.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_009",
+        "sample_id": "cable_test_normal_014",
+        "equipment_category": "cable",
+        "operator_persona": "shift_supervisor",
+        "tone": "direct",
+        "complaint_text": "I'm not sure whether this is normal. Could you take a look?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_010",
+        "sample_id": "screw_train_normal_082",
+        "equipment_category": "screw",
+        "operator_persona": "production_operator",
+        "tone": "casual",
+        "complaint_text": "I haven't noticed any problems with this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_011",
+        "sample_id": "screw_test_anomaly_109",
+        "equipment_category": "screw",
+        "operator_persona": "urgent_shift_operator",
+        "tone": "urgent",
+        "complaint_text": "Could you check this screw? I suspect there may be a visual issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_012",
+        "sample_id": "screw_test_normal_093",
+        "equipment_category": "screw",
+        "operator_persona": "routine_inspector",
+        "tone": "neutral",
+        "complaint_text": "Kindly assess the visible condition of this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_013",
+        "sample_id": "cable_test_anomaly_023",
+        "equipment_category": "cable",
+        "operator_persona": "maintenance_engineer",
+        "tone": "analytical",
+        "complaint_text": "I'm uncertain about the condition of this component. Please check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_014",
+        "sample_id": "metal_nut_test_anomaly_072",
+        "equipment_category": "metal_nut",
+        "operator_persona": "experienced_technician",
+        "tone": "technical",
+        "complaint_text": "Something about this metal nut looks unusual. Please inspect it.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_015",
+        "sample_id": "screw_test_anomaly_105",
+        "equipment_category": "screw",
+        "operator_persona": "experienced_technician",
+        "tone": "technical",
+        "complaint_text": "I haven't noticed any problems with this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_016",
+        "sample_id": "cable_train_normal_001",
+        "equipment_category": "cable",
+        "operator_persona": "urgent_shift_operator",
+        "tone": "urgent",
+        "complaint_text": "This component is submitted for routine quality inspection.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_017",
+        "sample_id": "cable_test_anomaly_024",
+        "equipment_category": "cable",
+        "operator_persona": "urgent_shift_operator",
+        "tone": "urgent",
+        "complaint_text": "Could you check this cable? I suspect there may be a visual issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_018",
+        "sample_id": "screw_test_anomaly_103",
+        "equipment_category": "screw",
+        "operator_persona": "detail_oriented_operator",
+        "tone": "descriptive",
+        "complaint_text": "Something seems a little different, but I cannot identify what it is.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_019",
+        "sample_id": "screw_test_normal_091",
+        "equipment_category": "screw",
+        "operator_persona": "maintenance_engineer",
+        "tone": "analytical",
+        "complaint_text": "I believe this component is in good condition. Can you verify?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_020",
+        "sample_id": "metal_nut_test_anomaly_076",
+        "equipment_category": "metal_nut",
+        "operator_persona": "previous_shift_reporter",
+        "tone": "indirect",
+        "complaint_text": "Could you check this metal nut? I suspect there may be a visual issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_021",
+        "sample_id": "screw_test_normal_094",
+        "equipment_category": "screw",
+        "operator_persona": "maintenance_engineer",
+        "tone": "analytical",
+        "complaint_text": "Please perform a visual inspection of this screw.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_022",
+        "sample_id": "screw_test_normal_095",
+        "equipment_category": "screw",
+        "operator_persona": "cautious_operator",
+        "tone": "cautious",
+        "complaint_text": "Could you check this screw? I suspect there may be a visual issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_023",
+        "sample_id": "metal_nut_test_anomaly_066",
+        "equipment_category": "metal_nut",
+        "operator_persona": "cautious_operator",
+        "tone": "cautious",
+        "complaint_text": "This metal nut appears to be fine. Please confirm its condition.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_024",
+        "sample_id": "metal_nut_test_anomaly_074",
+        "equipment_category": "metal_nut",
+        "operator_persona": "shift_supervisor",
+        "tone": "direct",
+        "complaint_text": "I have noticed something that doesn't seem right with this metal nut.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_025",
+        "sample_id": "cable_train_normal_009",
+        "equipment_category": "cable",
+        "operator_persona": "cautious_operator",
+        "tone": "cautious",
+        "complaint_text": "Something isn't working as expected. Please check this component for visible abnormalities.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_026",
+        "sample_id": "cable_train_normal_007",
+        "equipment_category": "cable",
+        "operator_persona": "shift_supervisor",
+        "tone": "direct",
+        "complaint_text": "We've noticed an operational concern. Please check whether anything visible could be related.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_027",
+        "sample_id": "screw_test_anomaly_113",
+        "equipment_category": "screw",
+        "operator_persona": "maintenance_engineer",
+        "tone": "analytical",
+        "complaint_text": "This screw appears to be fine. Please confirm its condition.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_028",
+        "sample_id": "metal_nut_test_anomaly_073",
+        "equipment_category": "metal_nut",
+        "operator_persona": "new_operator",
+        "tone": "uncertain",
+        "complaint_text": "I haven't noticed any problems with this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_029",
+        "sample_id": "cable_test_anomaly_026",
+        "equipment_category": "cable",
+        "operator_persona": "production_operator",
+        "tone": "casual",
+        "complaint_text": "I'm uncertain about the condition of this component. Please check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_030",
+        "sample_id": "cable_test_anomaly_035",
+        "equipment_category": "cable",
+        "operator_persona": "previous_shift_reporter",
+        "tone": "indirect",
+        "complaint_text": "I'm uncertain about the condition of this component. Please check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_031",
+        "sample_id": "cable_test_normal_011",
+        "equipment_category": "cable",
+        "operator_persona": "production_operator",
+        "tone": "casual",
+        "complaint_text": "I haven't noticed any problems with this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_032",
+        "sample_id": "screw_test_anomaly_120",
+        "equipment_category": "screw",
+        "operator_persona": "detail_oriented_operator",
+        "tone": "descriptive",
+        "complaint_text": "Everything seems normal during operation. Please perform a visual check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_033",
+        "sample_id": "screw_test_anomaly_118",
+        "equipment_category": "screw",
+        "operator_persona": "experienced_technician",
+        "tone": "technical",
+        "complaint_text": "Kindly assess the visible condition of this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_034",
+        "sample_id": "metal_nut_test_normal_052",
+        "equipment_category": "metal_nut",
+        "operator_persona": "production_operator",
+        "tone": "casual",
+        "complaint_text": "Could you check this metal nut? I suspect there may be a visual issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_035",
+        "sample_id": "metal_nut_train_normal_048",
+        "equipment_category": "metal_nut",
+        "operator_persona": "experienced_technician",
+        "tone": "technical",
+        "complaint_text": "Could you help determine whether anything needs attention here?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_036",
+        "sample_id": "screw_test_anomaly_101",
+        "equipment_category": "screw",
+        "operator_persona": "urgent_shift_operator",
+        "tone": "urgent",
+        "complaint_text": "Something isn't working as expected. Please check this component for visible abnormalities.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_037",
+        "sample_id": "screw_train_normal_085",
+        "equipment_category": "screw",
+        "operator_persona": "quality_inspector",
+        "tone": "formal",
+        "complaint_text": "Please perform a visual inspection of this screw.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_038",
+        "sample_id": "metal_nut_test_anomaly_068",
+        "equipment_category": "metal_nut",
+        "operator_persona": "detail_oriented_operator",
+        "tone": "descriptive",
+        "complaint_text": "This metal nut appears to be fine. Please confirm its condition.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_039",
+        "sample_id": "cable_train_normal_004",
+        "equipment_category": "cable",
+        "operator_persona": "new_operator",
+        "tone": "uncertain",
+        "complaint_text": "I believe this component is in good condition. Can you verify?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_040",
+        "sample_id": "cable_train_normal_010",
+        "equipment_category": "cable",
+        "operator_persona": "busy_operator",
+        "tone": "brief",
+        "complaint_text": "Could you check this cable? I suspect there may be a visual issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_041",
+        "sample_id": "cable_test_normal_013",
+        "equipment_category": "cable",
+        "operator_persona": "shift_supervisor",
+        "tone": "direct",
+        "complaint_text": "Please perform a visual inspection of this cable.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_042",
+        "sample_id": "cable_test_normal_019",
+        "equipment_category": "cable",
+        "operator_persona": "busy_operator",
+        "tone": "brief",
+        "complaint_text": "Please perform a visual inspection of this cable.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_043",
+        "sample_id": "cable_test_anomaly_028",
+        "equipment_category": "cable",
+        "operator_persona": "maintenance_engineer",
+        "tone": "analytical",
+        "complaint_text": "Everything seems normal during operation. Please perform a visual check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_044",
+        "sample_id": "screw_test_anomaly_116",
+        "equipment_category": "screw",
+        "operator_persona": "shift_supervisor",
+        "tone": "direct",
+        "complaint_text": "The component is associated with an operational issue. Could you inspect its visible condition?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_045",
+        "sample_id": "metal_nut_test_anomaly_075",
+        "equipment_category": "metal_nut",
+        "operator_persona": "maintenance_engineer",
+        "tone": "analytical",
+        "complaint_text": "Everything seems normal during operation. Please perform a visual check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_046",
+        "sample_id": "cable_test_normal_017",
+        "equipment_category": "cable",
+        "operator_persona": "busy_operator",
+        "tone": "brief",
+        "complaint_text": "I have noticed something that doesn't seem right with this cable.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_047",
+        "sample_id": "cable_test_anomaly_021",
+        "equipment_category": "cable",
+        "operator_persona": "cautious_operator",
+        "tone": "cautious",
+        "complaint_text": "This component caught my attention. Please examine it carefully.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_048",
+        "sample_id": "cable_test_anomaly_025",
+        "equipment_category": "cable",
+        "operator_persona": "detail_oriented_operator",
+        "tone": "descriptive",
+        "complaint_text": "Could you help determine whether anything needs attention here?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_049",
+        "sample_id": "screw_test_anomaly_102",
+        "equipment_category": "screw",
+        "operator_persona": "urgent_shift_operator",
+        "tone": "urgent",
+        "complaint_text": "Please perform a visual inspection of this screw.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_050",
+        "sample_id": "metal_nut_train_normal_041",
+        "equipment_category": "metal_nut",
+        "operator_persona": "quality_inspector",
+        "tone": "formal",
+        "complaint_text": "Something about this metal nut looks unusual. Please inspect it.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_051",
+        "sample_id": "metal_nut_test_normal_056",
+        "equipment_category": "metal_nut",
+        "operator_persona": "busy_operator",
+        "tone": "brief",
+        "complaint_text": "Please perform a visual inspection of this metal nut.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_052",
+        "sample_id": "cable_train_normal_002",
+        "equipment_category": "cable",
+        "operator_persona": "maintenance_engineer",
+        "tone": "analytical",
+        "complaint_text": "The component is associated with an operational issue. Could you inspect its visible condition?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_053",
+        "sample_id": "cable_test_normal_012",
+        "equipment_category": "cable",
+        "operator_persona": "maintenance_engineer",
+        "tone": "analytical",
+        "complaint_text": "Something about this cable looks unusual. Please inspect it.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_054",
+        "sample_id": "screw_train_normal_090",
+        "equipment_category": "screw",
+        "operator_persona": "production_operator",
+        "tone": "casual",
+        "complaint_text": "Everything seems normal during operation. Please perform a visual check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_055",
+        "sample_id": "screw_test_anomaly_112",
+        "equipment_category": "screw",
+        "operator_persona": "previous_shift_reporter",
+        "tone": "indirect",
+        "complaint_text": "Kindly assess the visible condition of this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_056",
+        "sample_id": "screw_test_anomaly_106",
+        "equipment_category": "screw",
+        "operator_persona": "new_operator",
+        "tone": "uncertain",
+        "complaint_text": "Could you help determine whether anything needs attention here?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_057",
+        "sample_id": "cable_test_normal_015",
+        "equipment_category": "cable",
+        "operator_persona": "experienced_technician",
+        "tone": "technical",
+        "complaint_text": "The component is associated with an operational issue. Could you inspect its visible condition?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_058",
+        "sample_id": "screw_train_normal_088",
+        "equipment_category": "screw",
+        "operator_persona": "new_operator",
+        "tone": "uncertain",
+        "complaint_text": "We've noticed an operational concern. Please check whether anything visible could be related.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_059",
+        "sample_id": "metal_nut_train_normal_043",
+        "equipment_category": "metal_nut",
+        "operator_persona": "detail_oriented_operator",
+        "tone": "descriptive",
+        "complaint_text": "Everything seems normal during operation. Please perform a visual check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_060",
+        "sample_id": "cable_test_anomaly_036",
+        "equipment_category": "cable",
+        "operator_persona": "quality_inspector",
+        "tone": "formal",
+        "complaint_text": "This component is submitted for routine quality inspection.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_061",
+        "sample_id": "screw_test_normal_099",
+        "equipment_category": "screw",
+        "operator_persona": "detail_oriented_operator",
+        "tone": "descriptive",
+        "complaint_text": "Something about this screw looks unusual. Please inspect it.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_062",
+        "sample_id": "cable_test_anomaly_031",
+        "equipment_category": "cable",
+        "operator_persona": "new_operator",
+        "tone": "uncertain",
+        "complaint_text": "This component is submitted for routine quality inspection.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_063",
+        "sample_id": "metal_nut_train_normal_049",
+        "equipment_category": "metal_nut",
+        "operator_persona": "busy_operator",
+        "tone": "brief",
+        "complaint_text": "Kindly assess the visible condition of this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_064",
+        "sample_id": "screw_train_normal_087",
+        "equipment_category": "screw",
+        "operator_persona": "routine_inspector",
+        "tone": "neutral",
+        "complaint_text": "Something seems a little different, but I cannot identify what it is.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_065",
+        "sample_id": "metal_nut_test_anomaly_079",
+        "equipment_category": "metal_nut",
+        "operator_persona": "new_operator",
+        "tone": "uncertain",
+        "complaint_text": "Please perform a visual inspection of this metal nut.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_066",
+        "sample_id": "metal_nut_test_anomaly_067",
+        "equipment_category": "metal_nut",
+        "operator_persona": "production_operator",
+        "tone": "casual",
+        "complaint_text": "Everything seems normal during operation. Please perform a visual check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_067",
+        "sample_id": "metal_nut_test_normal_055",
+        "equipment_category": "metal_nut",
+        "operator_persona": "quality_inspector",
+        "tone": "formal",
+        "complaint_text": "Could you help determine whether anything needs attention here?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_068",
+        "sample_id": "cable_test_anomaly_038",
+        "equipment_category": "cable",
+        "operator_persona": "previous_shift_reporter",
+        "tone": "indirect",
+        "complaint_text": "Kindly assess the visible condition of this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_069",
+        "sample_id": "metal_nut_train_normal_045",
+        "equipment_category": "metal_nut",
+        "operator_persona": "busy_operator",
+        "tone": "brief",
+        "complaint_text": "Kindly assess the visible condition of this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_070",
+        "sample_id": "cable_test_anomaly_030",
+        "equipment_category": "cable",
+        "operator_persona": "routine_inspector",
+        "tone": "neutral",
+        "complaint_text": "I have noticed something that doesn't seem right with this cable.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_071",
+        "sample_id": "metal_nut_test_normal_053",
+        "equipment_category": "metal_nut",
+        "operator_persona": "new_operator",
+        "tone": "uncertain",
+        "complaint_text": "Kindly assess the visible condition of this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_072",
+        "sample_id": "screw_train_normal_086",
+        "equipment_category": "screw",
+        "operator_persona": "detail_oriented_operator",
+        "tone": "descriptive",
+        "complaint_text": "This component caught my attention. Please examine it carefully.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_073",
+        "sample_id": "cable_test_anomaly_033",
+        "equipment_category": "cable",
+        "operator_persona": "experienced_technician",
+        "tone": "technical",
+        "complaint_text": "I'm not sure whether this is normal. Could you take a look?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_074",
+        "sample_id": "screw_test_normal_100",
+        "equipment_category": "screw",
+        "operator_persona": "urgent_shift_operator",
+        "tone": "urgent",
+        "complaint_text": "I haven't noticed any problems with this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_075",
+        "sample_id": "screw_test_anomaly_119",
+        "equipment_category": "screw",
+        "operator_persona": "detail_oriented_operator",
+        "tone": "descriptive",
+        "complaint_text": "Could you check this screw? I suspect there may be a visual issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_076",
+        "sample_id": "screw_test_anomaly_117",
+        "equipment_category": "screw",
+        "operator_persona": "urgent_shift_operator",
+        "tone": "urgent",
+        "complaint_text": "Please assess whether the component's appearance provides any clues about the reported issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_077",
+        "sample_id": "metal_nut_test_normal_059",
+        "equipment_category": "metal_nut",
+        "operator_persona": "previous_shift_reporter",
+        "tone": "indirect",
+        "complaint_text": "I have noticed something that doesn't seem right with this metal nut.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_078",
+        "sample_id": "cable_train_normal_008",
+        "equipment_category": "cable",
+        "operator_persona": "quality_inspector",
+        "tone": "formal",
+        "complaint_text": "Something isn't working as expected. Please check this component for visible abnormalities.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_079",
+        "sample_id": "screw_test_anomaly_115",
+        "equipment_category": "screw",
+        "operator_persona": "production_operator",
+        "tone": "casual",
+        "complaint_text": "Kindly assess the visible condition of this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_080",
+        "sample_id": "cable_test_normal_018",
+        "equipment_category": "cable",
+        "operator_persona": "routine_inspector",
+        "tone": "neutral",
+        "complaint_text": "We've noticed an operational concern. Please check whether anything visible could be related.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_081",
+        "sample_id": "screw_train_normal_083",
+        "equipment_category": "screw",
+        "operator_persona": "routine_inspector",
+        "tone": "neutral",
+        "complaint_text": "Please examine the component and document your observations.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_082",
+        "sample_id": "metal_nut_test_anomaly_061",
+        "equipment_category": "metal_nut",
+        "operator_persona": "production_operator",
+        "tone": "casual",
+        "complaint_text": "This metal nut appears to be fine. Please confirm its condition.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_083",
+        "sample_id": "cable_train_normal_003",
+        "equipment_category": "cable",
+        "operator_persona": "maintenance_engineer",
+        "tone": "analytical",
+        "complaint_text": "Could you help determine whether anything needs attention here?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_084",
+        "sample_id": "metal_nut_test_anomaly_062",
+        "equipment_category": "metal_nut",
+        "operator_persona": "previous_shift_reporter",
+        "tone": "indirect",
+        "complaint_text": "I haven't noticed any problems with this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_085",
+        "sample_id": "screw_train_normal_089",
+        "equipment_category": "screw",
+        "operator_persona": "urgent_shift_operator",
+        "tone": "urgent",
+        "complaint_text": "Kindly assess the visible condition of this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_086",
+        "sample_id": "metal_nut_test_anomaly_080",
+        "equipment_category": "metal_nut",
+        "operator_persona": "routine_inspector",
+        "tone": "neutral",
+        "complaint_text": "Please assess whether the component's appearance provides any clues about the reported issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_087",
+        "sample_id": "metal_nut_test_anomaly_065",
+        "equipment_category": "metal_nut",
+        "operator_persona": "detail_oriented_operator",
+        "tone": "descriptive",
+        "complaint_text": "This component is submitted for routine quality inspection.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_088",
+        "sample_id": "metal_nut_train_normal_044",
+        "equipment_category": "metal_nut",
+        "operator_persona": "quality_inspector",
+        "tone": "formal",
+        "complaint_text": "Could you check this metal nut? I suspect there may be a visual issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_089",
+        "sample_id": "metal_nut_test_anomaly_071",
+        "equipment_category": "metal_nut",
+        "operator_persona": "new_operator",
+        "tone": "uncertain",
+        "complaint_text": "I have noticed something that doesn't seem right with this metal nut.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_090",
+        "sample_id": "metal_nut_test_normal_060",
+        "equipment_category": "metal_nut",
+        "operator_persona": "cautious_operator",
+        "tone": "cautious",
+        "complaint_text": "Kindly assess the visible condition of this component.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_091",
+        "sample_id": "screw_test_anomaly_104",
+        "equipment_category": "screw",
+        "operator_persona": "quality_inspector",
+        "tone": "formal",
+        "complaint_text": "Something about this screw looks unusual. Please inspect it.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_092",
+        "sample_id": "screw_train_normal_081",
+        "equipment_category": "screw",
+        "operator_persona": "cautious_operator",
+        "tone": "cautious",
+        "complaint_text": "The component is associated with an operational issue. Could you inspect its visible condition?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_093",
+        "sample_id": "screw_test_anomaly_108",
+        "equipment_category": "screw",
+        "operator_persona": "urgent_shift_operator",
+        "tone": "urgent",
+        "complaint_text": "Please examine the component and document your observations.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_094",
+        "sample_id": "screw_test_normal_092",
+        "equipment_category": "screw",
+        "operator_persona": "detail_oriented_operator",
+        "tone": "descriptive",
+        "complaint_text": "I'm uncertain about the condition of this component. Please check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_095",
+        "sample_id": "screw_train_normal_084",
+        "equipment_category": "screw",
+        "operator_persona": "routine_inspector",
+        "tone": "neutral",
+        "complaint_text": "I'm uncertain about the condition of this component. Please check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_096",
+        "sample_id": "metal_nut_test_normal_054",
+        "equipment_category": "metal_nut",
+        "operator_persona": "production_operator",
+        "tone": "casual",
+        "complaint_text": "Something about this metal nut looks unusual. Please inspect it.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_097",
+        "sample_id": "metal_nut_test_anomaly_069",
+        "equipment_category": "metal_nut",
+        "operator_persona": "busy_operator",
+        "tone": "brief",
+        "complaint_text": "Everything seems normal during operation. Please perform a visual check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_098",
+        "sample_id": "metal_nut_test_anomaly_077",
+        "equipment_category": "metal_nut",
+        "operator_persona": "previous_shift_reporter",
+        "tone": "indirect",
+        "complaint_text": "I'm uncertain about the condition of this component. Please check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_099",
+        "sample_id": "cable_test_anomaly_029",
+        "equipment_category": "cable",
+        "operator_persona": "routine_inspector",
+        "tone": "neutral",
+        "complaint_text": "I believe this component is in good condition. Can you verify?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_100",
+        "sample_id": "metal_nut_train_normal_050",
+        "equipment_category": "metal_nut",
+        "operator_persona": "routine_inspector",
+        "tone": "neutral",
+        "complaint_text": "Everything seems normal during operation. Please perform a visual check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_101",
+        "sample_id": "cable_test_anomaly_022",
+        "equipment_category": "cable",
+        "operator_persona": "busy_operator",
+        "tone": "brief",
+        "complaint_text": "This cable appears to be fine. Please confirm its condition.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_102",
+        "sample_id": "cable_train_normal_005",
+        "equipment_category": "cable",
+        "operator_persona": "previous_shift_reporter",
+        "tone": "indirect",
+        "complaint_text": "This cable appears to be fine. Please confirm its condition.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_103",
+        "sample_id": "metal_nut_test_normal_051",
+        "equipment_category": "metal_nut",
+        "operator_persona": "cautious_operator",
+        "tone": "cautious",
+        "complaint_text": "Could you check this metal nut? I suspect there may be a visual issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_104",
+        "sample_id": "screw_test_normal_096",
+        "equipment_category": "screw",
+        "operator_persona": "experienced_technician",
+        "tone": "technical",
+        "complaint_text": "I have noticed something that doesn't seem right with this screw.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_105",
+        "sample_id": "metal_nut_test_anomaly_063",
+        "equipment_category": "metal_nut",
+        "operator_persona": "previous_shift_reporter",
+        "tone": "indirect",
+        "complaint_text": "This component is submitted for routine quality inspection.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_106",
+        "sample_id": "metal_nut_test_normal_057",
+        "equipment_category": "metal_nut",
+        "operator_persona": "experienced_technician",
+        "tone": "technical",
+        "complaint_text": "Something about this metal nut looks unusual. Please inspect it.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_107",
+        "sample_id": "screw_test_anomaly_110",
+        "equipment_category": "screw",
+        "operator_persona": "experienced_technician",
+        "tone": "technical",
+        "complaint_text": "Something about this screw looks unusual. Please inspect it.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_108",
+        "sample_id": "cable_test_anomaly_037",
+        "equipment_category": "cable",
+        "operator_persona": "shift_supervisor",
+        "tone": "direct",
+        "complaint_text": "This component caught my attention. Please examine it carefully.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_109",
+        "sample_id": "metal_nut_train_normal_042",
+        "equipment_category": "metal_nut",
+        "operator_persona": "cautious_operator",
+        "tone": "cautious",
+        "complaint_text": "Everything seems normal during operation. Please perform a visual check.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_110",
+        "sample_id": "metal_nut_train_normal_046",
+        "equipment_category": "metal_nut",
+        "operator_persona": "cautious_operator",
+        "tone": "cautious",
+        "complaint_text": "This component is submitted for routine quality inspection.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_111",
+        "sample_id": "cable_train_normal_006",
+        "equipment_category": "cable",
+        "operator_persona": "shift_supervisor",
+        "tone": "direct",
+        "complaint_text": "Could you help determine whether anything needs attention here?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_112",
+        "sample_id": "screw_test_normal_097",
+        "equipment_category": "screw",
+        "operator_persona": "cautious_operator",
+        "tone": "cautious",
+        "complaint_text": "We've noticed an operational concern. Please check whether anything visible could be related.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_113",
+        "sample_id": "metal_nut_test_anomaly_064",
+        "equipment_category": "metal_nut",
+        "operator_persona": "experienced_technician",
+        "tone": "technical",
+        "complaint_text": "Could you help determine whether anything needs attention here?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_114",
+        "sample_id": "cable_test_normal_016",
+        "equipment_category": "cable",
+        "operator_persona": "busy_operator",
+        "tone": "brief",
+        "complaint_text": "The component is associated with an operational issue. Could you inspect its visible condition?",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_115",
+        "sample_id": "screw_test_anomaly_107",
+        "equipment_category": "screw",
+        "operator_persona": "new_operator",
+        "tone": "uncertain",
+        "complaint_text": "Could you check this screw? I suspect there may be a visual issue.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_116",
+        "sample_id": "screw_test_anomaly_114",
+        "equipment_category": "screw",
+        "operator_persona": "shift_supervisor",
+        "tone": "direct",
+        "complaint_text": "We've noticed an operational concern. Please check whether anything visible could be related.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_117",
+        "sample_id": "metal_nut_train_normal_047",
+        "equipment_category": "metal_nut",
+        "operator_persona": "urgent_shift_operator",
+        "tone": "urgent",
+        "complaint_text": "Please examine the component and document your observations.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_118",
+        "sample_id": "cable_test_anomaly_040",
+        "equipment_category": "cable",
+        "operator_persona": "shift_supervisor",
+        "tone": "direct",
+        "complaint_text": "Something about this cable looks unusual. Please inspect it.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_119",
+        "sample_id": "cable_test_anomaly_032",
+        "equipment_category": "cable",
+        "operator_persona": "previous_shift_reporter",
+        "tone": "indirect",
+        "complaint_text": "I have noticed something that doesn't seem right with this cable.",
+        "source": "synthetic"
+    },
+    {
+        "complaint_id": "complaint_120",
+        "sample_id": "cable_test_anomaly_034",
+        "equipment_category": "cable",
+        "operator_persona": "quality_inspector",
+        "tone": "formal",
+        "complaint_text": "This component is submitted for routine quality inspection.",
+        "source": "synthetic"
+    }
+]
