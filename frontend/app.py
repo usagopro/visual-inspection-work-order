@@ -29,6 +29,92 @@ st.set_page_config(
     layout="wide"
 )
 
+def render_text_list(items, title_key=None, detail_keys=None):
+
+    if not items:
+        st.caption("No information available.")
+        return
+
+    if isinstance(items, str):
+        st.write(items)
+        return
+
+    if not isinstance(items, list):
+        st.write(items)
+        return
+
+    for index, item in enumerate(items, start=1):
+
+        if isinstance(item, str):
+            st.markdown(f"{index}. {item}")
+            continue
+
+        if isinstance(item, dict):
+
+            title = (
+                item.get(title_key)
+                if title_key
+                else None
+            )
+
+            title = (
+                title
+                or item.get("description")
+                or item.get("observation")
+                or item.get("issue")
+                or item.get("action")
+                or f"Item {index}"
+            )
+
+            st.markdown(f"**{index}. {title}**")
+
+            keys = detail_keys or [
+                "location",
+                "evidence",
+                "purpose",
+                "uncertainty"
+            ]
+
+            for key in keys:
+
+                value = item.get(key)
+
+                if value:
+                    label = key.replace("_", " ").title()
+                    st.write(f"**{label}:** {value}")
+
+            # Display nested supporting evidence.
+            supporting = item.get("supporting_evidence")
+
+            if supporting:
+                with st.expander("Supporting evidence"):
+                    for evidence in supporting:
+                        if isinstance(evidence, dict):
+                            st.markdown(
+                                f"**{evidence.get('source', 'Evidence')}:** "
+                                f"{evidence.get('evidence', '')}"
+                            )
+                        else:
+                            st.write(evidence)
+
+        else:
+            st.write(item)
+
+
+def render_observations(items, title):
+
+    st.markdown(f"**{title}**")
+
+    if not items:
+        st.caption("None reported.")
+        return
+
+    render_text_list(
+        items,
+        title_key="observation",
+        detail_keys=["location", "evidence"]
+    )
+
 
 # --------------------------------------------------
 # Header
@@ -141,6 +227,11 @@ if submitted:
 
                     st.session_state["inspection_result"] = result
 
+                    st.session_state["inspection_input_image"] = {
+                        "bytes": image_bytes,
+                        "name": uploaded_image.name
+                    }
+
                 else:
 
                     try:
@@ -174,7 +265,6 @@ if submitted:
 
                 st.error(f"Request error: {error}")
 
-
 # --------------------------------------------------
 # Display inspection results
 # --------------------------------------------------
@@ -184,50 +274,115 @@ result = st.session_state.get("inspection_result")
 if result:
 
     st.divider()
-
     st.header("2. Inspection Results")
 
-    st.write(
-        f"**Inspection ID:** `{result.get('inspection_id', 'N/A')}`"
+    st.caption(
+        f"Inspection ID: {result.get('inspection_id', 'N/A')}"
     )
 
     status = result.get("status", "unknown")
 
     if result.get("success"):
-
-        st.success(f"Inspection status: {status}")
-
+        st.success(f"Inspection completed: {status}")
     else:
-
         st.error(f"Inspection status: {status}")
 
         if result.get("error"):
             st.error(result["error"])
 
-    # Vision analysis
-    vision_analysis = result.get("vision_analysis")
+    # --------------------------------------------------
+    # Visual inspection
+    # --------------------------------------------------
 
-    if vision_analysis:
+    vision = result.get("vision_analysis")
 
-        with st.expander(
-            "Visual Inspection Analysis",
-            expanded=True
-        ):
-            st.json(vision_analysis)
+    if vision:
 
+        st.subheader("3. Visual Inspection Analysis")
+
+        st.markdown(
+            f"**Component:** "
+            f"{vision.get('component_type', 'Not identified')}"
+        )
+
+        st.write(
+            vision.get(
+                "component_description",
+                "No component description available."
+            )
+        )
+
+        col1, col2 = st.columns(2)
+
+        with col1:
+            render_observations(
+                vision.get("physical_observations", []),
+                "Physical Observations"
+            )
+
+        with col2:
+            render_observations(
+                vision.get("physical_abnormalities", []),
+                "Detected Abnormalities"
+            )
+
+        concerns = vision.get("configuration_concerns", [])
+
+        if concerns:
+            st.markdown("**Configuration Concerns**")
+            render_text_list(concerns)
+
+        with st.expander("Image quality and inspection limitations"):
+
+            st.write(
+                "**Image quality:**",
+                vision.get("image_quality", "Not specified")
+            )
+
+            st.markdown("**Uncertainty and limitations**")
+            render_text_list(
+                vision.get("uncertainty_and_limitations", [])
+            )
+
+            st.markdown("**Recommended verification**")
+            render_text_list(
+                vision.get("recommended_verification", [])
+            )
+
+    # --------------------------------------------------
     # Maintenance work order
+    # --------------------------------------------------
+
     work_order = result.get("maintenance_work_order")
 
     if work_order:
 
-        st.header("3. Maintenance Work Order")
+        st.divider()
+        st.header("4. Maintenance Work Order")
 
-        priority = work_order.get("priority", "Not specified")
-
-        st.metric(
-            "Maintenance Priority",
-            str(priority).upper()
+        priority = work_order.get(
+            "priority",
+            "Not specified"
         )
+
+        priority = (
+            priority.value
+            if hasattr(priority, "value")
+            else str(priority)
+        )
+
+        priority = priority.upper()
+
+        st.markdown("**Maintenance Priority**")
+
+        if priority == "CRITICAL":
+            st.error(priority)
+        elif priority == "HIGH":
+            st.warning(priority)
+        elif priority == "MEDIUM":
+            st.info(priority)
+        else:
+            st.success(priority)
 
         st.markdown("**Assessment Summary**")
 
@@ -239,84 +394,157 @@ if result:
         )
 
         st.markdown("**Evidence Reconciliation**")
-        st.json(work_order.get("evidence_reconciliation", {}))
+
+        # This field is a string, not JSON.
+        reconciliation = work_order.get(
+            "evidence_reconciliation"
+        )
+
+        if reconciliation:
+            st.write(reconciliation)
+        else:
+            st.caption("No evidence reconciliation available.")
 
         st.markdown("**Potential Maintenance Issues**")
-        st.json(work_order.get("potential_maintenance_issues", []))
+
+        render_text_list(
+            work_order.get("potential_maintenance_issues", []),
+            title_key="issue",
+            detail_keys=["uncertainty"]
+        )
 
         st.markdown("**Recommended Actions**")
-        st.json(work_order.get("recommended_actions", []))
 
-        st.markdown("**Required Verification**")
-        st.json(work_order.get("required_verification", []))
+        render_text_list(
+            work_order.get("recommended_actions", []),
+            title_key="action",
+            detail_keys=["purpose"]
+        )
 
-        st.markdown("**Safety Precautions**")
-        st.json(work_order.get("safety_precautions", []))
+        col1, col2 = st.columns(2)
 
-        st.markdown("**Unresolved Questions**")
-        st.json(work_order.get("unresolved_questions", []))
+        with col1:
 
-    # Generated illustration
+            with st.expander("Required Verification"):
+
+                render_text_list(
+                    work_order.get("required_verification", [])
+                )
+
+            with st.expander("Required Expertise"):
+
+                render_text_list(
+                    work_order.get("required_expertise", [])
+                )
+
+        with col2:
+
+            with st.expander("Safety Precautions", expanded=True):
+
+                render_text_list(
+                    work_order.get("safety_precautions", [])
+                )
+
+            with st.expander("Unresolved Questions"):
+
+                render_text_list(
+                    work_order.get("unresolved_questions", [])
+                )
+
+        with st.expander("Additional Limitations"):
+
+            render_text_list(
+                work_order.get("limitations", [])
+            )
+
+    # --------------------------------------------------
+    # Original image versus generated illustration
+    # --------------------------------------------------
+
     illustration = result.get("generated_illustration")
 
     if illustration:
 
-        st.header("4. AI-Generated Reference Illustration")
+        st.divider()
+        st.header("5. Maintenance Reference Illustration")
 
         if illustration.get("success"):
 
             st.info(
-                "This is an AI-generated reference illustration, "
-                "not actual inspection evidence."
+                "The following illustration is AI-generated. "
+                "It is not the original inspection image or "
+                "verified evidence of the component's condition."
             )
 
-            st.write(
+            image_info = st.session_state.get(
+                "inspection_input_image"
+            )
+
+            original_col, generated_col = st.columns(2)
+
+            with original_col:
+
+                st.markdown("**Original Inspection Image**")
+
+                if image_info:
+
+                    st.image(
+                        image_info["bytes"],
+                        caption=image_info["name"],
+                        use_container_width=True
+                    )
+                else:
+                    st.caption(
+                        "Original image is not available in this session."
+                    )
+
+            with generated_col:
+
+                st.markdown("**AI-Generated Reference Illustration**")
+
+                illustration_url = (
+                    f"{API_BASE_URL}/api/v1/inspections/"
+                    f"{result['inspection_id']}/illustration"
+                )
+
+                st.image(
+                    illustration_url,
+                    use_container_width=True
+                )
+
+            st.caption(
+                f"Generation model: "
+                f"{illustration.get('model', 'Not specified')}"
+            )
+
+            st.caption(
                 illustration.get("description", "")
-            )
-
-            st.caption(
-                f"Model: {illustration.get('model', 'Not specified')}"
-            )
-
-            st.caption(
-                f"Generated image location: "
-                f"{illustration.get('image_path', 'Not available')}"
-            )
-
-            illustration_url = (
-                f"{API_BASE_URL}/api/v1/inspections/"
-                f"{result['inspection_id']}/illustration"
-            )
-
-            st.image(
-                illustration_url,
-                caption="AI-generated maintenance reference illustration",
-                width=600
-            )
-
-            st.warning(
-                "This is an AI-generated reference illustration, "
-                "not actual inspection evidence."
             )
 
         else:
 
             st.warning(
                 "The maintenance illustration could not be generated. "
-                "The inspection and work order may still be available."
+                "The inspection report and work order remain available."
             )
 
             st.caption(
-                illustration.get("error", "Unknown illustration error.")
+                illustration.get(
+                    "error",
+                    "Unknown illustration error."
+                )
             )
 
+    # --------------------------------------------------
     # Human review
+    # --------------------------------------------------
+
     st.divider()
 
     if result.get("human_review_required", True):
 
         st.warning(
-            "Human review required: AI-generated findings and "
-            "maintenance recommendations must be verified by "
-            "qualified personnel before any maintenance action."
+            "Human review required. All AI-generated findings "
+            "and maintenance recommendations must be verified "
+            "by qualified personnel before maintenance action."
         )
