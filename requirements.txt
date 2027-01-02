@@ -1,4 +1,10 @@
-﻿google-genai
-Pillow
+google-genai
 python-dotenv
 pydantic
+Pillow
+requests
+fastapi
+uvicorn[standard]
+python-multipart
+streamlit
+httpx
