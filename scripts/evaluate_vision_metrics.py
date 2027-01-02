@@ -5,8 +5,8 @@ from collections import defaultdict
 
 
 GROUND_TRUTH_FILE = Path("dataset/metadata/ground_truth.json")
-RESULTS_FILE = Path("reports/vision_full_results.json")
-OUTPUT_FILE = Path("reports/vision_full_metrics.json")
+RESULTS_FILE = Path("reports/vision_full_v2_results.json")
+OUTPUT_FILE = Path("reports/vision_full_v2_metrics.json")
 
 
 def calculate_metrics(records):

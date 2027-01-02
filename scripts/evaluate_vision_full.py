@@ -16,8 +16,8 @@ from src.vision.prompts.prompt_builder import build_inspection_prompt
 DATASET_DIR = Path("dataset/images")
 OUTPUT_DIR = Path("reports")
 
-RESULTS_FILE = OUTPUT_DIR / "vision_full_results.json"
-METADATA_FILE = OUTPUT_DIR / "vision_full_run_metadata.json"
+RESULTS_FILE = OUTPUT_DIR / "vision_full_v2_results.json"
+METADATA_FILE = OUTPUT_DIR / "vision_full_v2_metadata.json"
 
 MAX_ATTEMPTS = 4
 REQUEST_DELAY = 2
