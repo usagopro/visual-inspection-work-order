@@ -1,0 +1,20 @@
+
+# AI model integrations
+google-genai
+
+# Configuration and validation
+python-dotenv
+pydantic
+
+# Image processing and HTTP requests
+Pillow
+requests
+
+# Backend API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Frontend
+streamlit
+httpx
